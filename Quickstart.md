@@ -24,7 +24,7 @@ Let's go!
 
 	``unzip path/to/elasticsearch-0.19.8.zip``
 
-3. Install JDBC river plugin (current version is 1.3.2, check for the most recent version, and if you have the file permissions to write into the ``plugins`` folder. If you have JDBC river plugins installed before, it is recommended to remove the folder ``plugins/river-jdbc``.
+3. Install JDBC river plugin (current version is 1.3.2, check for the most recent version, and if you have the file permissions to write into the ``plugins`` folder). If you have installed a JDBC river plugin before, it is recommended to remove the folder ``plugins/river-jdbc`` before installing a new version.
 
 	``./bin/plugin -install jprante/elasticsearch-river-jdbc/1.3.2``
 
