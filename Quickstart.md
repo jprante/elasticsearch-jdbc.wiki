@@ -5,7 +5,7 @@ A short guide for the impatient!
 
 Prerequisites:
 
-A running MySQL database with user ``test`` and password ``test``, a table ``orders``
+A running MySQL database ``test``, with user ``test`` and password ``test``, a table ``orders``
 
 A terminal / console with commands ``curl`` and ``unzip``
 
