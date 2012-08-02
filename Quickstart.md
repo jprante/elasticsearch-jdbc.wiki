@@ -21,6 +21,7 @@ Let's go!
 2. Unpack zip file into you favorite elasticsearch directory, we call it $ES_HOME
 
 	``cd $ES_HOME``
+
 	``unzip path/to/elasticsearch-0.19.8.zip``
 
 3. Install JDBC river plugin (current version is 1.3.2, check for the most recent version, and if you have the file permissions to write into the ``plugins`` folder. If you have JDBC river plugins installed before, it is recommended to remove the folder ``plugins/river-jdbc``.
@@ -29,7 +30,7 @@ Let's go!
 
 4. Download MySQL JDBC driver (current version is 5.1.21, check for the most recent version)
 
-	<http://dev.mysql.com/get/Downloads/Connector-J/mysql-connector-java-5.1.21.zip/from/http://cdn.mysql.com/>
+	``curl -OL http://dev.mysql.com/get/Downloads/Connector-J/mysql-connector-java-5.1.21.zip/from/http://cdn.mysql.com/``
 
 5. Add MySQL JDBC driver jar to JDBC river plugin directory
 
