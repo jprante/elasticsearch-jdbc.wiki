@@ -1,4 +1,3 @@
-
 Quickstart
 ==========
 
@@ -10,7 +9,7 @@ A running MySQL database with user ``test`` and password ``test``, a table ``ord
 
 A terminal / console with commands ``curl`` and ``unzip``
 
-Internet access (of cource)
+Internet access (of course)
 
 Let's go!
 ---------
