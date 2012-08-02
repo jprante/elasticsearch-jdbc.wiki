@@ -72,4 +72,4 @@ Let's go!
 What next?
 ----------
 
-Now, if you want more fine-tuning, you can drop ``jdbc`` the index, change the mapping for your data, change the index nane or type name, change the river creation settings, play with the fetch interval - whatever you like. 
+Now, if you want more fine-tuning, you can drop the index ``jdbc``, change the mapping, change the index name or type name, change the river creation settings, play with the data fetch interval - whatever you like. 
