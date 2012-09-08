@@ -21,7 +21,9 @@ JDBC River and PostgreSQL
 4. Download PostgreSQL JDBC driver
    
    Check http://jdbc.postgresql.org/download.html
+   
    Current version is JDBC4 Postgresql Driver, Version 9.1-902
+   
    Filname postgresql-9.1-902.jdbc4.jar
 
 5. Copy driver into river folder
