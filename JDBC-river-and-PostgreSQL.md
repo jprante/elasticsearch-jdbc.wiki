@@ -9,7 +9,7 @@ JDBC River and PostgreSQL
 
 2. Install Elasticsearch
    
-   Follow instructions on http://elasticserch.org
+   Follow instructions on http://elasticsearch.org
 
 3. Install JDBC River plugin
    
