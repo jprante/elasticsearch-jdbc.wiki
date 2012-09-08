@@ -13,7 +13,7 @@ JDBC River and PostgreSQL
 
 3. Install JDBC River plugin
    
-   Check for the latest JDBC river version unter http://github.com/jprante/elasticsearch-river/jdbc - current version is 1.3.2
+   Check for the latest JDBC river version under http://github.com/jprante/elasticsearch-river/jdbc - current version is 1.3.2
 
 	    cd $ES_HOME
 	    ./bin/plugin -install jprante/elasticsearch-river-jdbc/1.3.2
