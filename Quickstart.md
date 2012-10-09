@@ -16,13 +16,13 @@ Let's go!
 
 1. Download elasticsearch (current version is 0.19.8, check for the most recent version on http://elasticsearch.org) from
 
-	``curl -OL https://github.com/downloads/elasticsearch/elasticsearch/elasticsearch-0.19.8.zip``
+	``curl -OL https://github.com/downloads/elasticsearch/elasticsearch/elasticsearch-0.19.10.zip``
 
 2. Unpack zip file into you favorite elasticsearch directory, we call it $ES_HOME
 
 	``cd $ES_HOME``
 
-	``unzip path/to/elasticsearch-0.19.8.zip``
+	``unzip path/to/elasticsearch-0.19.10.zip``
 
 3. Install JDBC river plugin (current version is 1.3.2, check for the most recent version, and if you have the file permissions to write into the ``plugins`` folder). If you have installed a JDBC river plugin before, it is recommended to remove the folder ``plugins/river-jdbc`` before installing a new version.
 
