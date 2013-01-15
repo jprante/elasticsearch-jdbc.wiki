@@ -46,5 +46,4 @@ There are column labels with an underscore as prefix that are mapped to special 
 	_version   the version of this object
 	_parent    the parent, see http://www.elasticsearch.org/guide/reference/mapping/parent-field.html
 	_ttl       the time-to-live of this object, see http://www.elasticsearch.org/guide/reference/mapping/ttl-field.html
-	_routing   the routing of this object, see 
-http://www.elasticsearch.org/guide/reference/mapping/routing-field.html
+	_routing   the routing of this object, see http://www.elasticsearch.org/guide/reference/mapping/routing-field.html
