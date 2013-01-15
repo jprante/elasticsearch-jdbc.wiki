@@ -44,6 +44,14 @@ There are column labels with an underscore as prefix that are mapped to special 
 	_type      the type this object should be indexed into
 	_id        the id of this object
 	_version   the version of this object
-	_parent    the parent, see http://www.elasticsearch.org/guide/reference/mapping/parent-field.html
-	_ttl       the time-to-live of this object, see http://www.elasticsearch.org/guide/reference/mapping/ttl-field.html
-	_routing   the routing of this object, see http://www.elasticsearch.org/guide/reference/mapping/routing-field.html
+	_parent    the parent,
+	_ttl       the time-to-live of this object
+	_routing   the routing of this object
+
+See also
+
+http://www.elasticsearch.org/guide/reference/mapping/parent-field.html
+
+http://www.elasticsearch.org/guide/reference/mapping/ttl-field.html
+
+http://www.elasticsearch.org/guide/reference/mapping/routing-field.html
