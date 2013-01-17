@@ -6,9 +6,11 @@ For loading data from comma-separated-value files (CSV), a modified CSV JDBC dri
 Is is available from 
 
 	<repository>
-            <id>github-release-repo</id>
-            <url>https://github.com/xbib/maven-repo/raw/master/releases</url>
-        </repository>
+	    <id>github-release-repo</id>
+	    <url>https://github.com/xbib/maven-repo/raw/master/releases</url>
+	</repository>
+
+and
 
 	<dependency>
 	    <groupId>org.xbib</groupId>
