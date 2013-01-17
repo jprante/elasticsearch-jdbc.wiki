@@ -3,7 +3,7 @@ Loading CSV
 
 For loading data from comma-separated-value files (CSV), a modified CSV JDBC driver has been prepared.
 
-Is is available from 
+It is available from 
 
 	<repository>
 	    <id>github-release-repo</id>
