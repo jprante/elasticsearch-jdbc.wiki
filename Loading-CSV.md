@@ -1,6 +1,3 @@
-Loading CSV
------------
-
 For loading data from comma-separated-value files (CSV), a modified CSV JDBC driver has been prepared.
 
 It is available from 
