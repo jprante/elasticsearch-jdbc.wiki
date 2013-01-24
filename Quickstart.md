@@ -26,7 +26,7 @@ Let's go!
 
 3. Install JDBC river plugin (current version is 1.3.2, check for the most recent version, and if you have the file permissions to write into the ``plugins`` folder). If you have installed a JDBC river plugin before, it is recommended to remove the folder ``plugins/river-jdbc`` before installing a new version.
 
-	``./bin/plugin -install jprante/elasticsearch-river-jdbc/1.3.2``
+	``./bin/plugin -url http://bit.ly/10FJhEd -install river-jdbc``
 
 4. Download MySQL JDBC driver (current version is 5.1.21, check for the most recent version)
 
