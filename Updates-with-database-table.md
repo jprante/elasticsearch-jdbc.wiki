@@ -64,7 +64,7 @@ For example:
 	            "max_bulk_requests" : 30,
 	            "bulk_timeout" : "60s"
 	        }
-	    }
+	    }'
 	
 At each run, the table is asked for the three operation modes in the sequence *create*, *index*, *delete*. In the Elasticsearch log file you will see entries how many rows are being fetched, and the bulk activity. Example:
 
