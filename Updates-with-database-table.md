@@ -37,7 +37,7 @@ There are three operation types in Elasticsearch:
 - *index* document is being indexed and overwrites old documents
 - *delete* the object is being deleted).
 
-When a bulk response arrives, the JDBC river will acknowledge this in the acknowledge table by changing `target_operation` from `n/a` to the operation type and `target_timestamp` to the current time. If a failure has been occured, the columns `target_failed` will turn into `true` (or '1') and `target_message` will contain the failure message from the Elasticsearch bulk response.
+When a bulk response arrives, the JDBC river will acknowledge this in the acknowledge table by changing `target_operation` from `n/a` to the operation type and `target_timestamp` to the current time. If a failure has occurred, the columns `target_failed` will turn into `true` (or '1') and `target_message` will contain the failure message from the Elasticsearch bulk response.
 
 To set up a JDBC river with table management:
 
