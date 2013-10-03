@@ -19,8 +19,7 @@ The definition for the acknowledge table is
 	    `target_timestamp` timestamp,
 	    `target_operation` varchar(8) default 'n/a',
 	    `target_failed` boolean,
-	    `target_message` varchar(255),
-	    primary key (`_index`, `_type`, `_id`)
+	    `target_message` varchar(255)
 	);
 
 The syntax used here is MySQL, but other databases are supported as well.
