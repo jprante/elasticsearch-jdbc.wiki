@@ -16,10 +16,14 @@ The river table is an SQL table with the following definition.
 The definition for the acknowledge table is
 
 	create table my_jdbc_river_ack (
+	    `_index` varchar(64),
+	    `_type` varchar(64),
+	    `_id` varchar(64),
 	    `target_timestamp` timestamp,
 	    `target_operation` varchar(8) default 'n/a',
 	    `target_failed` boolean,
-	    `target_message` varchar(255)
+	    `target_message` varchar(255),
+	    primary key (`_index`, `_type`, `_id`)
 	);
 
 The syntax used here is MySQL, but other databases are supported as well.
