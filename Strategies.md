@@ -28,12 +28,7 @@ One-shot strategy
 
 The ``oneshot`` strategy is like the ``simple`` strategy, but there is no loop. The ``poll`` parameter is ignored. After a single run, the river stops.
 
-Table strategy
---------------
+Column strategy
+---------------
 
-The ``table`` strategy does not use an ``sql`` command. Instead, a whole table is prepared at the database side from which the rows are selected for indexing. The name of the table must be equal to the river name.
-
-The ``table`` strategy can be refined:
-
-- bulk responses form Elasticsearch can be acknowledged into another table, for tight coupling. As soon as the bulk response comes in, an SQL update command is triggered to save the state of indexing to the database side. The ``acknowledge`` parameter enables this mode. The name of the acknowledge table is the name of the table plus the suffix  ``_ack`` appended.
-
+TODO
