@@ -50,9 +50,7 @@ Let's go!
 	        "url" : "jdbc:mysql://localhost:3306/test",
 	        "user" : "test",
 	        "password" : "test",
-	        "sql" : "select * from orders"
-	    },
-	    "index" : {
+	        "sql" : "select * from orders",
 	        "index" : "jdbc",
 	        "type" : "jdbc"
 	    }
