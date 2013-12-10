@@ -11,7 +11,8 @@ Overview of the default parameter settings
 	        "user" : null,
 	        "password" : null,
 	        "sql" : null,
-            "sqlparams" : null,
+	        "sqlparams" : null,
+	        "callable" : false,
 	        "poll" : "1h",
 	        "rounding" : null,
 	        "scale" : 0,
@@ -23,9 +24,7 @@ Overview of the default parameter settings
 	        "locale" : Locale.getDefault().toLanguageTag(),
 	        "digesting" : true,
 	        "acksql" : null,
-	        "acksqlparams" : null          
-	    },
-	    "index" : {
+	        "acksqlparams" : null,
 	        "index" : "jdbc",
 	        "type" : "jdbc",
 	        "bulk_size" : 100,
@@ -46,11 +45,13 @@ Overview of the default parameter settings
 
 **user** the database user
 
-**password** the database user pasword
+**password** the database user password
 
 **sql** the SQL statement. If it ends with .sql, the statement is looked up in the file system
 
 **sqlparams** bind parameters for the SQL statement (in order)
+
+**callable** boolean flag, if true, the SQL statement is interpreted as a JDBC CallableStatement (default: false)
 
 **poll** time interval for repetitions (ignored in "oneshot" strategy)
 
@@ -87,7 +88,5 @@ Overview of the default parameter settings
 **index_settings** optional settings for the Elasticsearch index
 
 **type_mapping** optional mapping for the Elasticsearch index type
-
-**versioning** true if versioning should be used in the Elasticsearch indexed documents
 
 **acknowledge** true if Elasticsearch bulk responses should be acknowledged to a database table ('table' strategy only)
