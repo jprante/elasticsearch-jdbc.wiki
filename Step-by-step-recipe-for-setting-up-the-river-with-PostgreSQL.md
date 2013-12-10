@@ -56,9 +56,7 @@ JDBC River and PostgreSQL
                 "driver" : "org.postgresql.Driver",
                 "url" : "jdbc:postgresql://localhost:5432/test",
                 "user" : "fred",
-                "password" : "secret"
-            },
-            "index" : {
+                "password" : "secret",
                 "index" : "jdbc",
                 "type" : "jdbc"
             }
