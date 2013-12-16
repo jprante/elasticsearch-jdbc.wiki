@@ -2,7 +2,7 @@ Suggested reading: [SQL Server and Elastic Search Sitting In A Tree...](http://n
 
 1) Download ElasticSearch.
 
-2) Download SQL Server JDBC driver from [here](http://msdn.microsoft.com/en-us/sqlserver/aa937724.aspx)
+2) Download SQL Server JDBC driver from [here](http://msdn.microsoft.com/en-us/sqlserver/aa937724.aspx) Put the SQLJDBC4.jar file in the lib folder of elasticsearch. 
 
 3) Download the latest version of elasticsearch-river-jdbc using the plugin downloader.  i.e. navigate to the elasticsearch folder on your computer and run...
 ```
