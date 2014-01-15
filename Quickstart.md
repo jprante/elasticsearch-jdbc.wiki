@@ -32,7 +32,7 @@ Let's go!
 
 	``curl -OL http://dev.mysql.com/get/Downloads/Connector-J/mysql-connector-java-5.1.21.zip/from/http://cdn.mysql.com/``
 
-5. Add MySQL JDBC driver jar to JDBC river plugin directory
+5. Add MySQL JDBC driver jar to JDBC river plugin directory and set access permission for .jar file (at least chmod 644)
 
 	``cp mysql-connector-java-5.1.21-bin.jar $ES_HOME/plugins/river-jdbc/``
 
