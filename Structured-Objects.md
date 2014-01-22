@@ -1,6 +1,3 @@
-Structured objects
-------------------
-
 One of the advantage of SQL queries is the join operation. From many tables, new tuples can be formed.
 
 	curl -XPUT 'localhost:9200/_river/my_jdbc_river/_meta' -d '{
