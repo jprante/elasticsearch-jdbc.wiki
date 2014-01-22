@@ -23,12 +23,10 @@ put _river/scorecards_river/_meta
 {
     "type":"jdbc",
     "jdbc": {
-        "driver":"com.microsoft.sqlserver.jdbc.SQLServerDriver", 
         "url":"jdbc:sqlserver://localhost:1433;databaseName=ICFV",
         "user":"elasticsearch",
         "password":"elasticsearch",
-        "sql":"select * from ScoreCards",
-        "poll":"30s"
+        "sql":"select * from ScoreCards"
     }
 }
 ```
