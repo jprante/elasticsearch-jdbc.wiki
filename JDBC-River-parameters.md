@@ -1,92 +1,88 @@
-JDBC River parameters
----------------------
-
-Overview of the default parameter settings
+Overview of the default parameter settings:
 
 	{
 	    "jdbc" :{
-	        "strategy" : "oneshot",
-	        "driver" : null,
+	        "strategy" : "simple",
 	        "url" : null,
 	        "user" : null,
 	        "password" : null,
 	        "sql" : null,
-	        "sqlparams" : null,
-	        "callable" : false,
-	        "poll" : "1h",
+	        "schedule" : null,
+	        "poolsize" : 1,
 	        "rounding" : null,
-	        "scale" : 0,
+	        "scale" : 2,
 	        "autocommit" : false,
-	        "fetchsize" : 10,
+	        "fetchsize" : 10, /* Integer.MIN for MySQL */
 	        "max_rows" : 0,
 	        "max_retries" : 3,
-	        "max_retries_wait" : "10s",
+	        "max_retries_wait" : "30s",
 	        "locale" : Locale.getDefault().toLanguageTag(),
-	        "digesting" : true,
-	        "acksql" : null,
-	        "acksqlparams" : null,
 	        "index" : "jdbc",
 	        "type" : "jdbc",
 	        "bulk_size" : 100,
 	        "max_bulk_requests" : 30,
+	        "bulk_flush_interval" : "5s",
 	        "index_settings" : null,
-	        "type_mapping" : null,
-	        "versioning" : false,
-	        "acknowledge" : false,
+	        "type_mapping" : null
 	    }
 	}
 
 
-**strategy** the strategy of the JDBC river, currently implemented: "oneshot", "simple", "table"
+`strategy` -the strategy of the JDBC river, currently implemented: "simple", "column"
 
-**driver** the JDBC driver class
+`url` - the JDBC URL
 
-**url** the JDBC URL for the driver
+`user` - the JDBC database user
 
-**user** the database user
+`password` - the JDBC database password
 
-**password** the database user password
+`sql`  - SQL statement(s), either a string or a list. If a statement ends with .sql, the statement is looked up in the file system. Example for a list of SQL statements:
 
-**sql** the SQL statement. If it ends with .sql, the statement is looked up in the file system
+	"sql" : [
+	    {
+	        "statement" : "select ... from ... where a = ?, b = ?, c = ?",
+	        "parameter" : [ "value for a", "value for b", "value for c" ],
+	        "callable" : false
+	    },
+	    {
+	        "statement" : ...
+	    }
+	]
 
-**sqlparams** bind parameters for the SQL statement (in order)
+`parameter` - bind parameters for the SQL statement (in order)
 
-**callable** boolean flag, if true, the SQL statement is interpreted as a JDBC CallableStatement (default: false)
+`callable` - boolean flag, if true, the SQL statement is interpreted as a JDBC CallableStatement (default: false)
 
-**poll** time interval for repetitions (ignored in "oneshot" strategy)
+`schedule` - a cron expression for scheduled execution. Syntax is equivalent to the Quartz cron expression format and is documented at http://jprante.github.io/elasticsearch-river-jdbc/apidocs/org/xbib/elasticsearch/river/jdbc/support/cron/CronExpression.html
 
-**rounding**  rounding mode for numeric values: "ceiling", "down", "floor", "halfdown", "halfeven", "halfup", "unnecessary", "up"
+`poolsize` - the pool size of the thread pool that executes the scheduled SQL statements
 
-**scale**  the precision of the numeric values
+`rounding` -  rounding mode for numeric values: "ceiling", "down", "floor", "halfdown", "halfeven", "halfup", "unnecessary", "up"
 
-**autocommit**  true if each statement should be automatically executed
+`scale` -  the precision of the numeric values
 
-**fetchsize** the fetchsize for large result sets, most drivers implement fetchsize to control the amount of rows in the buffer while iterating through the result set
+`autocommit` -  true if each statement should be automatically executed
 
-**max_rows** limit the number of rows fetches by a statement, the rest of the rows is ignored
+`fetchsize` - the fetchsize for large result sets, most drivers implement `fetchsize` to control the amount of rows in the buffer while iterating through the result set
 
-**max_retries** the number of retries to (re)connect to a database
+`max_rows` - limit the number of rows fetches by a statement, the rest of the rows is ignored
 
-**max_retries_wait** the time that should be waited between retries
+`max_retries` - the number of retries to (re)connect to a database
 
-**locale** the default locale (used for parsing numerical values, floating point character)
+`max_retries_wait` - the time that should be waited between retries
 
-**digesting** if a checksum should be used for the data indexed by each run (required for updates by versioning)
+`locale` - the default locale (used for parsing numerical values, floating point character)
 
-**acksql** an insert/update acknowledge SQL statement that is executed after a result set has been fetched
+`index` - the Elasticsearch index used for indexing the data from JDBC
 
-**acksqlparams** bind parameters for the acknowledge SQL statement
+`type` - the Elasticsearch type of the index used for indexing the data from JDBC
 
-**index** the Elasticsearch index used for indexing the data from JDBC
+`bulk_size` - the length of each bulk index request submitted
 
-**type** the Elasticsearch type of the index used for indexing the data from JDBC
+`max_bulk_requests` - the maximum number of concurrent bulk requests
 
-**bulk_size** the length of each bulk index request submitted
+`bulk_flush_interval` - the time period the bulk processor is flushing outstanding documents
 
-**max_bulk_requests** the maximum number of concurrent bulk requests
+`index_settings` - optional settings for the Elasticsearch index
 
-**index_settings** optional settings for the Elasticsearch index
-
-**type_mapping** optional mapping for the Elasticsearch index type
-
-**acknowledge** true if Elasticsearch bulk responses should be acknowledged to a database table ('table' strategy only)
+`type_mapping` - optional mapping for the Elasticsearch index type
