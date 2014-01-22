@@ -1,6 +1,3 @@
-Labeled columns
----------------
-
 In SQL, each column may be labeled. This label is used by the JDBC river for JSON object construction. The dot is the path separator for the object strcuture.
 
 For example, this JDBC river
@@ -8,7 +5,6 @@ For example, this JDBC river
 	curl -XPUT 'localhost:9200/_river/my_jdbc_river/_meta' -d '{
 	    "type" : "jdbc",
 	    "jdbc" : {
-	        "driver" : "com.mysql.jdbc.Driver",
 	        "url" : "jdbc:mysql://localhost:3306/test",
 	        "user" : "",
 	        "password" : "",
