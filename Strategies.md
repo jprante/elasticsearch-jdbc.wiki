@@ -1,6 +1,6 @@
 The JDBC river plugin can be configured for different methods of data transport. Such methods of data transports are called a 'strategy'. 
 
-Be default, the JDBC River implements a ``simple`` strategy. 
+By default, the JDBC River implements a ``simple`` strategy. 
 
 Simple strategy
 ---------------
