@@ -6,7 +6,7 @@ Statement bind parameters must be declared within an array `"parameter" : [ ....
 
 Callable statements must be declared with `"callable": true`
 
-The `schedule` specification is a cron specification. In this example, the river instance is called every minute.
+By default, the river runs once and then waits forever until being removed. The `schedule` specification is an optional cron specification. In this example, the river instance is called every minute.
 
 	curl -XPUT 'localhost:9200/_river/my_jdbc_river/_meta' -d '{
 		"type" : "jdbc",
