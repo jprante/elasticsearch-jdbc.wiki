@@ -1,4 +1,3 @@
-
 A short guide for the impatient!
 
 Prerequisites:
@@ -8,6 +7,15 @@ A running MySQL database ``test``, with user ``test`` and password ``test``, a t
 A terminal / console with commands ``curl`` and ``unzip``
 
 Internet access (of course)
+
+Homebrew users
+---------
+If you are installing elasticsearch with homebrew you will need to locate your $ES_HOME directory. The easiest way to do this is by navigating to
+
+PATH_TO_SERVER:9200/_cluster/nodes?settings=true&pretty=true
+
+See this Stack Overflow question for more details
+http://stackoverflow.com/questions/11954677/how-do-i-find-where-elasticsearch-is-installing-my-plugins
 
 Let's go!
 ---------
