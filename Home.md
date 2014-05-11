@@ -1,1 +1,1 @@
-Welcome to the elasticsearch-river-jdbc wiki!
+This is the main page for the JDBC plugin wiki. Select your wiki page.
