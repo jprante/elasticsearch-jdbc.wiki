@@ -22,7 +22,7 @@ Let's go!
 
 1. Download elasticsearch (current version is 1.0.0.RC1, check for the most recent version on http://elasticsearch.org) from
 
-	``curl -OL https://github.com/elasticsearch/elasticsearch/archive/v1.0.0.RC1.zip``
+	``curl -OL https://download.elasticsearch.org/elasticsearch/elasticsearch/elasticsearch-1.0.0RC1.zip``
 
 2. Unpack zip file into you favorite elasticsearch directory, we call it $ES_HOME
 
