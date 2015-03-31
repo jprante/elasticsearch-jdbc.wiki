@@ -7,22 +7,23 @@ The setup is very easy.
 
 In this example, I assume you are on Linux and want to connect to a MySQL DB.
 
-1. Install Elasticsearch as usual
+1.  Install Elasticsearch as usual
 
-2. Install JDBC plugin with the ./bin/plugin tool and add a JDBC driver jar as usual.
-   This means, you must install JDBC plugin on all nodes of the cluster and you must 
-   restart all nodes to activate the plugin cluster-wide.
+2.  Install JDBC plugin with the `./bin/plugin` tool and add a JDBC driver jar as usual.
+    This means, you must install JDBC plugin on all nodes of the cluster and you must 
+    restart all nodes to activate the plugin cluster-wide.
 
-3. Now we decide not to use the river API, but instead the feeder mechanism, which
+3.  Now we decide not to use the river API, but instead the feeder mechanism, which
     works by starting a separate JVM.
 
-4. Set a bash variable ES_HOME to the home directory of Elasticsearch (if not already exists)
+4.  Set a bash variable `ES_HOME` to the home directory of Elasticsearch (if not already exists)
 
-5. Create a JDBC feed script directory
-
+5.  Create a JDBC feed script directory
+    ```
     mkdir -p $ES_HOME/bin/feeder/
+    ```
    
-6.  Create  JDBC feed script $ES_HOME/bin/feeder/mysql.sh
+6.  Create  JDBC feed script `$ES_HOME/bin/feeder/mysql.sh`
     ```
     #!/bin/bash
 
