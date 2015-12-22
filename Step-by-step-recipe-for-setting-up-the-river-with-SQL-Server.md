@@ -1,5 +1,3 @@
-Suggested reading: [SQL Server and Elastic Search Sitting In A Tree...](http://nitschinger.at/Elastic-Search-and-SQL-Server-are-sitting-in-a-tree)
-
 1) Download ElasticSearch 1.0.0.RC1
 
 2) Download SQL Server JDBC driver from [here](http://msdn.microsoft.com/en-us/sqlserver/aa937724.aspx) Put the SQLJDBC4.jar file in the lib folder of elasticsearch. 
