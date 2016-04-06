@@ -1,3 +1,9 @@
+Rivers were deprecated in Elasticsearch 1.5 and removed in Elasticsearch 2.0.
+
+See https://www.elastic.co/blog/deprecating_rivers for more details. So please take care if you are using 2.0 above.
+
+===========================
+
 A short guide for the impatient!
 
 Prerequisites:
